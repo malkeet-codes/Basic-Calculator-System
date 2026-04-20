@@ -1,2 +1,14 @@
 # Basic-Calculator-System
-A basic calculator application built to perform fundamental arithmetic operations including addition, subtraction, multiplication, and division with user-friendly input handling.
+## 📌 Description
+This project is a basic calculator application that performs fundamental arithmetic operations such as addition, subtraction, multiplication, and division.
+
+## 🚀 Features
+- Supports four basic operations
+- Simple and user-friendly interface
+- Handles user input efficiently
+
+## 🛠️ Technologies Used
+- Python
+
+## 📚 Purpose
+This project was created to strengthen programming fundamentals and logical thinking.
